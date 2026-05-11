@@ -1,0 +1,6 @@
+{
+  "name": "Geomatics Middle East",
+  "description": "Professional geospatial solutions and advanced engineering services based in Muscat, Oman. Specialists in surveying, drones, and HDPE fusion.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
